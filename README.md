@@ -9,7 +9,7 @@
 <p><samp>
 <a href="https://www.linkedin.com/in/francisco-rodriguez-pons-058913218/">LinkedIn</a>
 &nbsp;·&nbsp;
-<a href="mailto:franciscorodriguezpons@gmail.com">franciscorodriguezpons@gmail.com</a>
+<a href="mailto:franciscorodriguezpons1@gmail.com">franciscorodriguezpons1@gmail.com</a>
 &nbsp;·&nbsp;
 Córdoba, Argentina
 &nbsp;·&nbsp;
@@ -18,7 +18,7 @@ English &nbsp;/&nbsp; <a href="#versión-en-español">Español ↓</a>
 
 <p>
   <a href="https://www.linkedin.com/in/francisco-rodriguez-pons-058913218/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:franciscorodriguezpons@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:franciscorodriguezpons1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Open_to_work-Full_Stack_%7C_Backend-2EA44F?style=for-the-badge" alt="Open to work" />
 </p>
 
@@ -148,7 +148,7 @@ I build web products end to end: REST APIs and business logic on the backend, ty
 <samp>
 <a href="https://www.linkedin.com/in/francisco-rodriguez-pons-058913218/">LinkedIn</a>
 &nbsp;·&nbsp;
-<a href="mailto:franciscorodriguezpons@gmail.com">franciscorodriguezpons@gmail.com</a>
+<a href="mailto:franciscorodriguezpons1@gmail.com">franciscorodriguezpons1@gmail.com</a>
 &nbsp;·&nbsp;
 Córdoba, Argentina
 &nbsp;·&nbsp;
